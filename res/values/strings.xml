@@ -15590,4 +15590,14 @@
     <!-- Search keywords for Human interface device access setting -->
     <string name="keywords_access_hid">hid, human, access, device</string>
     <!-- Access HID end -->
+    <!-- MediaTek eSIM hardware switch, title [CHAR LIMIT=40] -->
+    <string name="esim_hardware_toggle_title">Enable eSIM</string>
+    <!-- MediaTek eSIM hardware switch, summary [CHAR LIMIT=NONE] -->
+    <string name="esim_hardware_toggle_summary">Use the embedded SIM instead of the physical SIM in slot 2. Requires root access.</string>
+    <!-- Shown when the eSIM hardware switch cannot reach the modem [CHAR LIMIT=NONE] -->
+    <string name="esim_toggle_failed">Couldn\'t change the eSIM state</string>
+    <!-- Shown when the eSIM hardware switch is used during a call [CHAR LIMIT=NONE] -->
+    <string name="esim_toggle_call_active">Can\'t change the eSIM state during a call</string>
+    <!-- Shown when root access is missing for the eSIM hardware switch [CHAR LIMIT=NONE] -->
+    <string name="esim_toggle_no_root">Root access is required to change the eSIM state</string>
 </resources>

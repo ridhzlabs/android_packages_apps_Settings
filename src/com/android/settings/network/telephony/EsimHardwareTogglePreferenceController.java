@@ -70,7 +70,7 @@ public class EsimHardwareTogglePreferenceController extends TogglePreferenceCont
 
     @Override
     public int getAvailabilityStatus() {
-        return findSu() != null ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return AVAILABLE;
     }
 
     @Override

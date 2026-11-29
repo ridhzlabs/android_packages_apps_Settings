@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 ridhzxlabs
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Devices with a shared physical SIM 2 / eUICC connection override this
+         to true in a resource overlay. -->
+    <bool name="config_mtk_euicc_slot_switch">false</bool>
+</resources>

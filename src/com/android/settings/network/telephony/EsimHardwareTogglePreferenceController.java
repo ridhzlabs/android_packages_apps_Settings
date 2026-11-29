@@ -36,6 +36,8 @@ import androidx.preference.TwoStatePreference;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settingslib.core.lifecycle.events.OnStart;
+import com.android.settingslib.core.lifecycle.events.OnStop;
 
 /**
  * Switches the shared SIM 2 connection between the physical SIM and the eUICC.
@@ -46,7 +48,8 @@ import com.android.settings.core.TogglePreferenceController;
  * the bridge. The bridge verifies the caller's signature before touching the
  * modem and re-reads the state after a selection.
  */
-public class EsimHardwareTogglePreferenceController extends TogglePreferenceController {
+public class EsimHardwareTogglePreferenceController extends TogglePreferenceController
+        implements OnStart, OnStop {
     private static final String TAG = "EsimHwToggle";
     private static final String PREF_NAME = "esim_hardware";
     private static final String STATE_KEY = "esim_hardware_enabled";
@@ -107,7 +110,7 @@ public class EsimHardwareTogglePreferenceController extends TogglePreferenceCont
     @Override
     public int getAvailabilityStatus() {
         return mContext.getResources().getBoolean(R.bool.config_mtk_euicc_slot_switch)
-                ? AVAILABLE : UNSUPPORTED;
+                ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
     }
 
     @Override

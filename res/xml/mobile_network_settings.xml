@@ -86,6 +86,12 @@
             settings:allowDividerAbove="true"/>
 
         <SwitchPreferenceCompat
+            android:key="esim_hardware_toggle"
+            android:order="75"
+            android:title="@string/esim_hardware_toggle_title"
+            android:summary="@string/esim_hardware_toggle_summary"
+            settings:controller="com.android.settings.network.telephony.EsimHardwareTogglePreferenceController"/>
+        <SwitchPreferenceCompat
             android:key="auto_data_switch"
             android:order="80"
             android:title="@string/auto_data_switch_title"

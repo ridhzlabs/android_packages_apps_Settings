@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 ridhzxlabs
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Settings > Network & internet > SIMs > <carrier>: shared SIM 2 switch. -->
+    <string name="esim_hardware_toggle_title">Enable eSIM</string>
+    <string name="esim_hardware_toggle_summary">Use the embedded SIM instead of the physical SIM in slot 2</string>
+    <string name="esim_toggle_unavailable">The eSIM hardware switch is unavailable</string>
+    <string name="esim_toggle_failed">Could not change the eSIM connection</string>
+    <string name="esim_toggle_blocked">Cannot switch eSIM during a call or for this user</string>
+</resources>
